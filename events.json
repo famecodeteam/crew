@@ -1,19 +1,19 @@
 {
   "abudhabi": {
     "displayName": "Abu Dhabi",
-    "lastUpdated": "2026-12-05T14:53:03.753Z",
+    "lastUpdated": "2026-12-06T14:51:39.807Z",
     "eventCount": 0,
     "events": []
   },
   "albany": {
     "displayName": "Albany",
-    "lastUpdated": "2026-12-05T14:53:05.582Z",
+    "lastUpdated": "2026-12-06T14:51:41.739Z",
     "eventCount": 0,
     "events": []
   },
   "albuquerque": {
     "displayName": "Albuquerque",
-    "lastUpdated": "2026-12-05T14:53:07.340Z",
+    "lastUpdated": "2026-12-06T14:51:43.661Z",
     "eventCount": 1,
     "events": [
       {
@@ -36,19 +36,19 @@
   },
   "alkhobar": {
     "displayName": "Al Khobar",
-    "lastUpdated": "2026-12-05T14:53:08.984Z",
+    "lastUpdated": "2026-12-06T14:51:45.428Z",
     "eventCount": 0,
     "events": []
   },
   "allentown": {
     "displayName": "Allentown",
-    "lastUpdated": "2026-12-05T14:53:10.770Z",
+    "lastUpdated": "2026-12-06T14:51:47.376Z",
     "eventCount": 0,
     "events": []
   },
   "amsterdam": {
     "displayName": "Amsterdam",
-    "lastUpdated": "2026-12-05T14:53:12.842Z",
+    "lastUpdated": "2026-12-06T14:51:49.600Z",
     "eventCount": 2,
     "events": [
       {
@@ -87,13 +87,13 @@
   },
   "ankara": {
     "displayName": "Ankara",
-    "lastUpdated": "2026-12-05T14:53:14.468Z",
+    "lastUpdated": "2026-12-06T14:51:51.338Z",
     "eventCount": 0,
     "events": []
   },
   "arizona": {
     "displayName": "Arizona",
-    "lastUpdated": "2026-12-05T14:53:16.371Z",
+    "lastUpdated": "2026-12-06T14:51:53.251Z",
     "eventCount": 1,
     "events": [
       {
@@ -116,96 +116,79 @@
   },
   "athens": {
     "displayName": "Athens",
-    "lastUpdated": "2026-12-05T14:53:18.045Z",
+    "lastUpdated": "2026-12-06T14:51:55.009Z",
     "eventCount": 0,
     "events": []
   },
   "atlanta": {
     "displayName": "Atlanta",
-    "lastUpdated": "2026-12-05T14:53:19.878Z",
+    "lastUpdated": "2026-12-06T14:51:57.093Z",
     "eventCount": 0,
     "events": []
   },
   "auckland": {
     "displayName": "Auckland",
-    "lastUpdated": "2026-12-05T14:53:21.620Z",
+    "lastUpdated": "2026-12-06T14:51:58.874Z",
     "eventCount": 0,
     "events": []
   },
   "austin": {
     "displayName": "Austin",
-    "lastUpdated": "2026-12-05T14:53:23.459Z",
-    "eventCount": 1,
-    "events": [
-      {
-        "id": "LvZ18Q9v4PVAjL8Z0XN7z",
-        "name": "BRICK CONVENTION | LEGO Fan Expo | Austin, TX",
-        "url": "https://www.universe.com/events/brick-convention-lego-fan-expo-austin-tx-tickets-JLZ5T6?ref=ticketmaster",
-        "date": "2026-12-05",
-        "time": "10:00:00",
-        "venueName": "Palmer Events Center",
-        "venueAddress": "900 Barton Springs Road",
-        "venueCity": "Austin",
-        "venueCountry": "United States Of America",
-        "segment": "Miscellaneous",
-        "genre": "Hobby/Special Interest Expos",
-        "subGenre": "Hobby/Special Interest Expos",
-        "image": "https://s1.ticketm.net/dam/a/cb9/2a470012-0338-429b-ae98-a4af0e8fdcb9_SOURCE",
-        "priceRange": null
-      }
-    ]
+    "lastUpdated": "2026-12-06T14:52:00.718Z",
+    "eventCount": 0,
+    "events": []
   },
   "bahrain": {
     "displayName": "Bahrain",
-    "lastUpdated": "2026-12-05T14:53:25.034Z",
+    "lastUpdated": "2026-12-06T14:52:02.398Z",
     "eventCount": 0,
     "events": []
   },
   "bali": {
     "displayName": "Bali",
-    "lastUpdated": "2026-12-05T14:53:26.660Z",
+    "lastUpdated": "2026-12-06T14:52:04.159Z",
     "eventCount": 0,
     "events": []
   },
   "baltimore": {
     "displayName": "Baltimore",
-    "lastUpdated": "2026-12-05T14:53:28.517Z",
+    "lastUpdated": "2026-12-06T14:52:06.244Z",
     "eventCount": 0,
     "events": []
   },
   "barcelona": {
     "displayName": "Barcelona",
-    "lastUpdated": "2026-12-05T14:53:30.165Z",
+    "lastUpdated": "2026-12-06T14:52:07.950Z",
     "eventCount": 0,
     "events": []
   },
   "batonrouge": {
     "displayName": "Baton Rouge",
-    "lastUpdated": "2026-12-05T14:53:31.927Z",
+    "lastUpdated": "2026-12-06T14:52:09.716Z",
     "eventCount": 0,
     "events": []
   },
   "beijing": {
     "displayName": "Beijing",
-    "lastUpdated": "2026-12-05T14:53:33.560Z",
+    "lastUpdated": "2026-12-06T14:52:11.485Z",
     "eventCount": 0,
     "events": []
   },
   "beirut": {
     "displayName": "Beirut",
-    "lastUpdated": "2026-12-05T14:53:35.195Z",
+    "lastUpdated": "2026-12-06T14:52:13.197Z",
     "eventCount": 0,
     "events": []
   },
   "belgrade": {
     "displayName": "Belgrade",
-    "lastUpdated": "2026-12-05T14:53:36.831Z",
+    "lastUpdated": "2026-12-06T14:52:14.879Z",
     "eventCount": 0,
     "events": []
   },
   "berlin": {
     "displayName": "Berlin",
-    "lastUpdated": "2026-12-05T14:53:38.659Z",
+    "lastUpdated": "2026-12-06T14:52:16.883Z",
     "eventCount": 1,
     "events": [
       {
@@ -228,49 +211,49 @@
   },
   "birmingham": {
     "displayName": "Birmingham",
-    "lastUpdated": "2026-12-05T14:53:40.441Z",
+    "lastUpdated": "2026-12-06T14:52:18.758Z",
     "eventCount": 0,
     "events": []
   },
   "bologna": {
     "displayName": "Bologna",
-    "lastUpdated": "2026-12-05T14:53:42.068Z",
+    "lastUpdated": "2026-12-06T14:52:20.465Z",
     "eventCount": 0,
     "events": []
   },
   "bordeaux": {
     "displayName": "Bordeaux",
-    "lastUpdated": "2026-12-05T14:53:43.626Z",
+    "lastUpdated": "2026-12-06T14:52:22.165Z",
     "eventCount": 0,
     "events": []
   },
   "boston": {
     "displayName": "Boston",
-    "lastUpdated": "2026-12-05T14:53:45.510Z",
+    "lastUpdated": "2026-12-06T14:52:24.083Z",
     "eventCount": 0,
     "events": []
   },
   "bratislava": {
     "displayName": "Bratislava",
-    "lastUpdated": "2026-12-05T14:53:47.180Z",
+    "lastUpdated": "2026-12-06T14:52:25.784Z",
     "eventCount": 0,
     "events": []
   },
   "bridgeport": {
     "displayName": "Bridgeport",
-    "lastUpdated": "2026-12-05T14:53:48.832Z",
+    "lastUpdated": "2026-12-06T14:52:27.518Z",
     "eventCount": 0,
     "events": []
   },
   "brisbane": {
     "displayName": "Brisbane",
-    "lastUpdated": "2026-12-05T14:53:50.476Z",
+    "lastUpdated": "2026-12-06T14:52:29.250Z",
     "eventCount": 0,
     "events": []
   },
   "bristol": {
     "displayName": "Bristol",
-    "lastUpdated": "2026-12-05T14:53:52.191Z",
+    "lastUpdated": "2026-12-06T14:52:31.138Z",
     "eventCount": 1,
     "events": [
       {
@@ -293,7 +276,7 @@
   },
   "brno": {
     "displayName": "Brno",
-    "lastUpdated": "2026-12-05T14:53:54.009Z",
+    "lastUpdated": "2026-12-06T14:52:32.847Z",
     "eventCount": 1,
     "events": [
       {
@@ -316,67 +299,51 @@
   },
   "bronx": {
     "displayName": "Bronx",
-    "lastUpdated": "2026-12-05T14:53:55.676Z",
+    "lastUpdated": "2026-12-06T14:52:34.587Z",
     "eventCount": 0,
     "events": []
   },
   "brooklyn": {
     "displayName": "Brooklyn",
-    "lastUpdated": "2026-12-05T14:53:57.447Z",
+    "lastUpdated": "2026-12-06T14:52:36.593Z",
     "eventCount": 0,
     "events": []
   },
   "brussels": {
     "displayName": "Brussels",
-    "lastUpdated": "2026-12-05T14:53:59.166Z",
+    "lastUpdated": "2026-12-06T14:52:38.304Z",
     "eventCount": 0,
     "events": []
   },
   "bucharest": {
     "displayName": "Bucharest",
-    "lastUpdated": "2026-12-05T14:54:00.769Z",
+    "lastUpdated": "2026-12-06T14:52:40.037Z",
     "eventCount": 0,
     "events": []
   },
   "budapest": {
     "displayName": "Budapest",
-    "lastUpdated": "2026-12-05T14:54:02.371Z",
+    "lastUpdated": "2026-12-06T14:52:41.943Z",
     "eventCount": 0,
     "events": []
   },
   "buffalo": {
     "displayName": "Buffalo",
-    "lastUpdated": "2026-12-05T14:54:04.129Z",
+    "lastUpdated": "2026-12-06T14:52:43.932Z",
     "eventCount": 0,
     "events": []
   },
   "calgary": {
     "displayName": "Calgary",
-    "lastUpdated": "2026-12-05T14:54:05.926Z",
+    "lastUpdated": "2026-12-06T14:52:45.942Z",
     "eventCount": 0,
     "events": []
   },
   "california": {
     "displayName": "California",
-    "lastUpdated": "2026-12-05T14:54:08.106Z",
+    "lastUpdated": "2026-12-06T14:52:48.265Z",
     "eventCount": 10,
     "events": [
-      {
-        "id": "G5vYZ_5925f5N",
-        "name": "JOHN SUMMIT - CTRL ESCAPE ARENA TOUR",
-        "url": "https://www.ticketmaster.com/john-summit-ctrl-escape-arena-tour-oakland-california-12-05-2026/event/1C0064B5CF2D42E3",
-        "date": "2026-12-05",
-        "time": "19:00:00",
-        "venueName": "Oakland Arena",
-        "venueAddress": "7000 Coliseum Way",
-        "venueCity": "Oakland",
-        "venueCountry": "United States Of America",
-        "segment": "Music",
-        "genre": "Dance/Electronic",
-        "subGenre": "Amapiano",
-        "image": "https://s1.ticketm.net/dam/a/b99/44736a1a-46cb-41c3-8c65-d735b5a45b99_SOURCE",
-        "priceRange": null
-      },
       {
         "id": "vvG1IZ_oAM_0ZM",
         "name": "JOHN SUMMIT - CTRL ESCAPE TOUR",
@@ -520,24 +487,40 @@
         "subGenre": "Fairs & Festivals",
         "image": "https://s1.ticketm.net/dam/a/4c2/bac7ae96-6fcc-42ac-882a-fb3843e1f4c2_RETINA_PORTRAIT_16_9.jpg",
         "priceRange": null
+      },
+      {
+        "id": "LvZ18Qn-AXOdsIb7NEweK",
+        "name": "Jurassic Quest – Anaheim, CA | Anaheim Convention Center",
+        "url": "https://www.universe.com/events/jurassic-quest-anaheim-ca-anaheim-convention-center-tickets-ZY0Q1P?ref=ticketmaster",
+        "date": "2027-01-02",
+        "time": "12:00:00",
+        "venueName": "The Anaheim Convention Center",
+        "venueAddress": "800 W Katella Ave",
+        "venueCity": "Anaheim",
+        "venueCountry": "United States Of America",
+        "segment": "Miscellaneous",
+        "genre": "Fairs & Festivals",
+        "subGenre": "Fairs & Festivals",
+        "image": "https://s1.ticketm.net/dam/a/4c2/bac7ae96-6fcc-42ac-882a-fb3843e1f4c2_RETINA_PORTRAIT_16_9.jpg",
+        "priceRange": null
       }
     ]
   },
   "cambridge": {
     "displayName": "Cambridge",
-    "lastUpdated": "2026-12-05T14:54:09.766Z",
+    "lastUpdated": "2026-12-06T14:52:49.972Z",
     "eventCount": 0,
     "events": []
   },
   "capecoral": {
     "displayName": "Cape Coral",
-    "lastUpdated": "2026-12-05T14:54:11.367Z",
+    "lastUpdated": "2026-12-06T14:52:51.755Z",
     "eventCount": 0,
     "events": []
   },
   "charleston": {
     "displayName": "Charleston",
-    "lastUpdated": "2026-12-05T14:54:13.128Z",
+    "lastUpdated": "2026-12-06T14:52:53.709Z",
     "eventCount": 1,
     "events": [
       {
@@ -560,8 +543,8 @@
   },
   "charlotte": {
     "displayName": "Charlotte",
-    "lastUpdated": "2026-12-05T14:54:14.903Z",
-    "eventCount": 1,
+    "lastUpdated": "2026-12-06T14:52:55.632Z",
+    "eventCount": 2,
     "events": [
       {
         "id": "G5eVZ_f9hLEON",
@@ -578,18 +561,34 @@
         "subGenre": "MLS",
         "image": "https://s1.ticketm.net/dam/a/f6e/308835c9-2787-46e7-b887-3fe19dcc6f6e_SOURCE",
         "priceRange": null
+      },
+      {
+        "id": "G5eVZ_f9jgESt",
+        "name": "2026 MLS Playoffs Conference Finals: Charlotte FC v Columbus Crew",
+        "url": "https://www.ticketmaster.com/2026-mls-playoffs-conference-finals-charlotte-charlotte-north-carolina-12-12-2026/event/2D006545DCD67CE9",
+        "date": "2026-12-12",
+        "time": "12:30:00",
+        "venueName": "Bank of America Stadium",
+        "venueAddress": "800 South Mint Street",
+        "venueCity": "Charlotte",
+        "venueCountry": "United States Of America",
+        "segment": "Sports",
+        "genre": "Soccer",
+        "subGenre": "MLS",
+        "image": "https://s1.ticketm.net/dam/a/f6e/308835c9-2787-46e7-b887-3fe19dcc6f6e_SOURCE",
+        "priceRange": null
       }
     ]
   },
   "chengjiang": {
     "displayName": "Chengjiang",
-    "lastUpdated": "2026-12-05T14:54:16.464Z",
+    "lastUpdated": "2026-12-06T14:52:57.326Z",
     "eventCount": 0,
     "events": []
   },
   "chicago": {
     "displayName": "Chicago",
-    "lastUpdated": "2026-12-05T14:54:18.330Z",
+    "lastUpdated": "2026-12-06T14:52:59.373Z",
     "eventCount": 1,
     "events": [
       {
@@ -612,19 +611,19 @@
   },
   "cincinnati": {
     "displayName": "Cincinnati",
-    "lastUpdated": "2026-12-05T14:54:20.189Z",
+    "lastUpdated": "2026-12-06T14:53:01.479Z",
     "eventCount": 0,
     "events": []
   },
   "cleveland": {
     "displayName": "Cleveland",
-    "lastUpdated": "2026-12-05T14:54:21.969Z",
+    "lastUpdated": "2026-12-06T14:53:03.367Z",
     "eventCount": 0,
     "events": []
   },
   "colorado": {
     "displayName": "Colorado",
-    "lastUpdated": "2026-12-05T14:54:24.082Z",
+    "lastUpdated": "2026-12-06T14:53:05.521Z",
     "eventCount": 6,
     "events": [
       {
@@ -727,13 +726,13 @@
   },
   "coloradosprings": {
     "displayName": "Colorado Springs",
-    "lastUpdated": "2026-12-05T14:54:25.726Z",
+    "lastUpdated": "2026-12-06T14:53:07.444Z",
     "eventCount": 0,
     "events": []
   },
   "columbus": {
     "displayName": "Columbus",
-    "lastUpdated": "2026-12-05T14:54:27.569Z",
+    "lastUpdated": "2026-12-06T14:53:09.445Z",
     "eventCount": 1,
     "events": [
       {
@@ -756,13 +755,13 @@
   },
   "concord": {
     "displayName": "Concord",
-    "lastUpdated": "2026-12-05T14:54:29.237Z",
+    "lastUpdated": "2026-12-06T14:53:11.251Z",
     "eventCount": 0,
     "events": []
   },
   "connecticut": {
     "displayName": "Connecticut",
-    "lastUpdated": "2026-12-05T14:54:31.097Z",
+    "lastUpdated": "2026-12-06T14:53:13.225Z",
     "eventCount": 9,
     "events": [
       {
@@ -913,37 +912,37 @@
   },
   "copenhagen": {
     "displayName": "Copenhagen",
-    "lastUpdated": "2026-12-05T14:54:32.731Z",
+    "lastUpdated": "2026-12-06T14:53:15.002Z",
     "eventCount": 0,
     "events": []
   },
   "cyprus": {
     "displayName": "Cyprus",
-    "lastUpdated": "2026-12-05T14:54:34.308Z",
+    "lastUpdated": "2026-12-06T14:53:16.721Z",
     "eventCount": 0,
     "events": []
   },
   "dallas": {
     "displayName": "Dallas",
-    "lastUpdated": "2026-12-05T14:54:36.199Z",
+    "lastUpdated": "2026-12-06T14:53:18.639Z",
     "eventCount": 0,
     "events": []
   },
   "dammam": {
     "displayName": "Dammam",
-    "lastUpdated": "2026-12-05T14:54:38.035Z",
+    "lastUpdated": "2026-12-06T14:53:20.342Z",
     "eventCount": 0,
     "events": []
   },
   "dayton": {
     "displayName": "Dayton",
-    "lastUpdated": "2026-12-05T14:54:39.787Z",
+    "lastUpdated": "2026-12-06T14:53:22.288Z",
     "eventCount": 0,
     "events": []
   },
   "denver": {
     "displayName": "Denver",
-    "lastUpdated": "2026-12-05T14:54:41.857Z",
+    "lastUpdated": "2026-12-06T14:53:24.467Z",
     "eventCount": 5,
     "events": [
       {
@@ -1030,25 +1029,25 @@
   },
   "detroit": {
     "displayName": "Detroit",
-    "lastUpdated": "2026-12-05T14:54:43.600Z",
+    "lastUpdated": "2026-12-06T14:53:26.301Z",
     "eventCount": 0,
     "events": []
   },
   "dresden": {
     "displayName": "Dresden",
-    "lastUpdated": "2026-12-05T14:54:45.267Z",
+    "lastUpdated": "2026-12-06T14:53:28.014Z",
     "eventCount": 0,
     "events": []
   },
   "dubai": {
     "displayName": "Dubai",
-    "lastUpdated": "2026-12-05T14:54:46.981Z",
+    "lastUpdated": "2026-12-06T14:53:29.746Z",
     "eventCount": 0,
     "events": []
   },
   "dublin": {
     "displayName": "Dublin",
-    "lastUpdated": "2026-12-05T14:54:48.795Z",
+    "lastUpdated": "2026-12-06T14:53:31.664Z",
     "eventCount": 2,
     "events": [
       {
@@ -1087,19 +1086,19 @@
   },
   "dusseldorf": {
     "displayName": "Dusseldorf",
-    "lastUpdated": "2026-12-05T14:54:50.491Z",
+    "lastUpdated": "2026-12-06T14:53:33.415Z",
     "eventCount": 0,
     "events": []
   },
   "edinburgh": {
     "displayName": "Edinburgh",
-    "lastUpdated": "2026-12-05T14:54:52.249Z",
+    "lastUpdated": "2026-12-06T14:53:35.160Z",
     "eventCount": 0,
     "events": []
   },
   "edmonton": {
     "displayName": "Edmonton",
-    "lastUpdated": "2026-12-05T14:54:54.139Z",
+    "lastUpdated": "2026-12-06T14:53:37.008Z",
     "eventCount": 1,
     "events": [
       {
@@ -1122,7 +1121,7 @@
   },
   "elpaso": {
     "displayName": "El Paso",
-    "lastUpdated": "2026-12-05T14:54:55.858Z",
+    "lastUpdated": "2026-12-06T14:53:38.817Z",
     "eventCount": 1,
     "events": [
       {
@@ -1145,19 +1144,19 @@
   },
   "esbjerg": {
     "displayName": "Esbjerg",
-    "lastUpdated": "2026-12-05T14:54:57.456Z",
+    "lastUpdated": "2026-12-06T14:53:40.647Z",
     "eventCount": 0,
     "events": []
   },
   "florence": {
     "displayName": "Florence",
-    "lastUpdated": "2026-12-05T14:54:59.108Z",
+    "lastUpdated": "2026-12-06T14:53:42.475Z",
     "eventCount": 0,
     "events": []
   },
   "florida": {
     "displayName": "Florida",
-    "lastUpdated": "2026-12-05T14:55:01.023Z",
+    "lastUpdated": "2026-12-06T14:53:44.508Z",
     "eventCount": 3,
     "events": [
       {
@@ -1212,73 +1211,73 @@
   },
   "fortworth": {
     "displayName": "Fort Worth",
-    "lastUpdated": "2026-12-05T14:55:02.719Z",
+    "lastUpdated": "2026-12-06T14:53:46.365Z",
     "eventCount": 0,
     "events": []
   },
   "france": {
     "displayName": "France",
-    "lastUpdated": "2026-12-05T14:55:04.322Z",
+    "lastUpdated": "2026-12-06T14:53:48.062Z",
     "eventCount": 0,
     "events": []
   },
   "frankfurt": {
     "displayName": "Frankfurt",
-    "lastUpdated": "2026-12-05T14:55:06.029Z",
+    "lastUpdated": "2026-12-06T14:53:49.788Z",
     "eventCount": 0,
     "events": []
   },
   "fresno": {
     "displayName": "Fresno",
-    "lastUpdated": "2026-12-05T14:55:07.879Z",
+    "lastUpdated": "2026-12-06T14:53:51.816Z",
     "eventCount": 0,
     "events": []
   },
   "geneva": {
     "displayName": "Geneva",
-    "lastUpdated": "2026-12-05T14:55:09.694Z",
+    "lastUpdated": "2026-12-06T14:53:53.517Z",
     "eventCount": 0,
     "events": []
   },
   "genoa": {
     "displayName": "Genoa",
-    "lastUpdated": "2026-12-05T14:55:11.312Z",
+    "lastUpdated": "2026-12-06T14:53:55.200Z",
     "eventCount": 0,
     "events": []
   },
   "glasgow": {
     "displayName": "Glasgow",
-    "lastUpdated": "2026-12-05T14:55:13.214Z",
+    "lastUpdated": "2026-12-06T14:53:57.387Z",
     "eventCount": 0,
     "events": []
   },
   "halifax": {
     "displayName": "Halifax",
-    "lastUpdated": "2026-12-05T14:55:14.890Z",
+    "lastUpdated": "2026-12-06T14:53:59.150Z",
     "eventCount": 0,
     "events": []
   },
   "hamburg": {
     "displayName": "Hamburg",
-    "lastUpdated": "2026-12-05T14:55:16.591Z",
+    "lastUpdated": "2026-12-06T14:54:00.978Z",
     "eventCount": 0,
     "events": []
   },
   "hamilton": {
     "displayName": "Hamilton",
-    "lastUpdated": "2026-12-05T14:55:18.334Z",
+    "lastUpdated": "2026-12-06T14:54:02.837Z",
     "eventCount": 0,
     "events": []
   },
   "hannover": {
     "displayName": "Hannover",
-    "lastUpdated": "2026-12-05T14:55:20.029Z",
+    "lastUpdated": "2026-12-06T14:54:04.571Z",
     "eventCount": 0,
     "events": []
   },
   "hartford": {
     "displayName": "Hartford",
-    "lastUpdated": "2026-12-05T14:55:21.809Z",
+    "lastUpdated": "2026-12-06T14:54:06.384Z",
     "eventCount": 9,
     "events": [
       {
@@ -1429,19 +1428,19 @@
   },
   "helsinki": {
     "displayName": "Helsinki",
-    "lastUpdated": "2026-12-05T14:55:23.599Z",
+    "lastUpdated": "2026-12-06T14:54:08.268Z",
     "eventCount": 0,
     "events": []
   },
   "hongkong": {
     "displayName": "Hong Kong",
-    "lastUpdated": "2026-12-05T14:55:25.215Z",
+    "lastUpdated": "2026-12-06T14:54:09.896Z",
     "eventCount": 0,
     "events": []
   },
   "honolulu": {
     "displayName": "Honolulu",
-    "lastUpdated": "2026-12-05T14:55:26.883Z",
+    "lastUpdated": "2026-12-06T14:54:11.751Z",
     "eventCount": 2,
     "events": [
       {
@@ -1480,25 +1479,25 @@
   },
   "houston": {
     "displayName": "Houston",
-    "lastUpdated": "2026-12-05T14:55:28.690Z",
+    "lastUpdated": "2026-12-06T14:54:13.705Z",
     "eventCount": 0,
     "events": []
   },
   "indianapolis": {
     "displayName": "Indianapolis",
-    "lastUpdated": "2026-12-05T14:55:30.526Z",
+    "lastUpdated": "2026-12-06T14:54:15.577Z",
     "eventCount": 0,
     "events": []
   },
   "istanbul": {
     "displayName": "Istanbul",
-    "lastUpdated": "2026-12-05T14:55:32.175Z",
+    "lastUpdated": "2026-12-06T14:54:17.273Z",
     "eventCount": 0,
     "events": []
   },
   "jacksonville": {
     "displayName": "Jacksonville",
-    "lastUpdated": "2026-12-05T14:55:33.956Z",
+    "lastUpdated": "2026-12-06T14:54:19.082Z",
     "eventCount": 1,
     "events": [
       {
@@ -1521,19 +1520,19 @@
   },
   "jeddah": {
     "displayName": "Jeddah",
-    "lastUpdated": "2026-12-05T14:55:35.634Z",
+    "lastUpdated": "2026-12-06T14:54:20.787Z",
     "eventCount": 0,
     "events": []
   },
   "kansascity": {
     "displayName": "Kansas City",
-    "lastUpdated": "2026-12-05T14:55:37.560Z",
+    "lastUpdated": "2026-12-06T14:54:22.603Z",
     "eventCount": 0,
     "events": []
   },
   "kokoszki": {
     "displayName": "Kokoszki",
-    "lastUpdated": "2026-12-05T14:55:39.535Z",
+    "lastUpdated": "2026-12-06T14:54:24.519Z",
     "eventCount": 1,
     "events": [
       {
@@ -1556,13 +1555,13 @@
   },
   "kuwait": {
     "displayName": "Kuwait",
-    "lastUpdated": "2026-12-05T14:55:41.096Z",
+    "lastUpdated": "2026-12-06T14:54:26.174Z",
     "eventCount": 0,
     "events": []
   },
   "lasvegas": {
     "displayName": "Las Vegas",
-    "lastUpdated": "2026-12-05T14:55:43.047Z",
+    "lastUpdated": "2026-12-06T14:54:28.160Z",
     "eventCount": 10,
     "events": [
       {
@@ -1729,43 +1728,43 @@
   },
   "lebanon": {
     "displayName": "Lebanon",
-    "lastUpdated": "2026-12-05T14:55:44.663Z",
+    "lastUpdated": "2026-12-06T14:54:29.805Z",
     "eventCount": 0,
     "events": []
   },
   "leeds": {
     "displayName": "Leeds",
-    "lastUpdated": "2026-12-05T14:55:46.439Z",
+    "lastUpdated": "2026-12-06T14:54:31.723Z",
     "eventCount": 0,
     "events": []
   },
   "leipzig": {
     "displayName": "Leipzig",
-    "lastUpdated": "2026-12-05T14:55:48.275Z",
+    "lastUpdated": "2026-12-06T14:54:33.760Z",
     "eventCount": 0,
     "events": []
   },
   "lisbon": {
     "displayName": "Lisbon",
-    "lastUpdated": "2026-12-05T14:55:49.938Z",
+    "lastUpdated": "2026-12-06T14:54:35.461Z",
     "eventCount": 0,
     "events": []
   },
   "littlerock": {
     "displayName": "Little Rock",
-    "lastUpdated": "2026-12-05T14:55:51.596Z",
+    "lastUpdated": "2026-12-06T14:54:37.244Z",
     "eventCount": 0,
     "events": []
   },
   "liverpool": {
     "displayName": "Liverpool",
-    "lastUpdated": "2026-12-05T14:55:53.346Z",
+    "lastUpdated": "2026-12-06T14:54:39.100Z",
     "eventCount": 0,
     "events": []
   },
   "london": {
     "displayName": "London",
-    "lastUpdated": "2026-12-05T14:55:55.210Z",
+    "lastUpdated": "2026-12-06T14:54:41.172Z",
     "eventCount": 4,
     "events": [
       {
@@ -1836,13 +1835,13 @@
   },
   "longbeach": {
     "displayName": "Long Beach",
-    "lastUpdated": "2026-12-05T14:55:57.070Z",
+    "lastUpdated": "2026-12-06T14:54:43.257Z",
     "eventCount": 0,
     "events": []
   },
   "losangeles": {
     "displayName": "Los Angeles",
-    "lastUpdated": "2026-12-05T14:55:58.930Z",
+    "lastUpdated": "2026-12-06T14:54:45.291Z",
     "eventCount": 2,
     "events": [
       {
@@ -1881,7 +1880,7 @@
   },
   "louisville": {
     "displayName": "Louisville",
-    "lastUpdated": "2026-12-05T14:56:00.781Z",
+    "lastUpdated": "2026-12-06T14:54:47.255Z",
     "eventCount": 10,
     "events": [
       {
@@ -2048,37 +2047,37 @@
   },
   "luxembourgcity": {
     "displayName": "Luxembourg City",
-    "lastUpdated": "2026-12-05T14:56:02.362Z",
+    "lastUpdated": "2026-12-06T14:54:48.964Z",
     "eventCount": 0,
     "events": []
   },
   "lyon": {
     "displayName": "Lyon",
-    "lastUpdated": "2026-12-05T14:56:04.036Z",
+    "lastUpdated": "2026-12-06T14:54:50.739Z",
     "eventCount": 0,
     "events": []
   },
   "madrid": {
     "displayName": "Madrid",
-    "lastUpdated": "2026-12-05T14:56:05.842Z",
+    "lastUpdated": "2026-12-06T14:54:52.633Z",
     "eventCount": 0,
     "events": []
   },
   "malaga": {
     "displayName": "Malaga",
-    "lastUpdated": "2026-12-05T14:56:07.519Z",
+    "lastUpdated": "2026-12-06T14:54:54.366Z",
     "eventCount": 0,
     "events": []
   },
   "manchester": {
     "displayName": "Manchester",
-    "lastUpdated": "2026-12-05T14:56:09.403Z",
+    "lastUpdated": "2026-12-06T14:54:56.272Z",
     "eventCount": 0,
     "events": []
   },
   "manhattan": {
     "displayName": "Manhattan",
-    "lastUpdated": "2026-12-05T14:56:11.223Z",
+    "lastUpdated": "2026-12-06T14:54:58.237Z",
     "eventCount": 1,
     "events": [
       {
@@ -2101,13 +2100,13 @@
   },
   "marseille": {
     "displayName": "Marseille",
-    "lastUpdated": "2026-12-05T14:56:12.884Z",
+    "lastUpdated": "2026-12-06T14:54:59.955Z",
     "eventCount": 0,
     "events": []
   },
   "massachusetts": {
     "displayName": "Massachusetts",
-    "lastUpdated": "2026-12-05T14:56:14.772Z",
+    "lastUpdated": "2026-12-06T14:55:01.977Z",
     "eventCount": 1,
     "events": [
       {
@@ -2130,25 +2129,9 @@
   },
   "mcallen": {
     "displayName": "Mcallen",
-    "lastUpdated": "2026-12-05T14:56:16.542Z",
+    "lastUpdated": "2026-12-06T14:55:03.919Z",
     "eventCount": 10,
     "events": [
-      {
-        "id": "G5dIZ_pCQNPbj",
-        "name": "South Pole Illuminated Festival 2026 - McAllen Convention Center",
-        "url": "https://www.ticketmaster.com/south-pole-illuminated-festival-2026-mcallen-mcallen-texas-12-05-2026/event/3A0065639A8E561C",
-        "date": "2026-12-05",
-        "time": "17:30:00",
-        "venueName": "McAllen Convention Center",
-        "venueAddress": "700 Convention Center Blvd.",
-        "venueCity": "McAllen",
-        "venueCountry": "United States Of America",
-        "segment": "Miscellaneous",
-        "genre": "Fairs & Festivals",
-        "subGenre": "Fairs & Festivals",
-        "image": "https://s1.ticketm.net/dam/a/139/88d0b962-4b62-49ad-b9cb-aed2e2f2f139_RETINA_LANDSCAPE_16_9.jpg",
-        "priceRange": null
-      },
       {
         "id": "G5dIZ_pCQ0gbx",
         "name": "South Pole Illuminated Festival 2026 - McAllen Convention Center",
@@ -2292,24 +2275,40 @@
         "subGenre": "Fairs & Festivals",
         "image": "https://s1.ticketm.net/dam/a/139/88d0b962-4b62-49ad-b9cb-aed2e2f2f139_RETINA_LANDSCAPE_16_9.jpg",
         "priceRange": null
+      },
+      {
+        "id": "G5dIZ_piagbvc",
+        "name": "South Pole Illuminated Festival 2026 - McAllen Convention Center",
+        "url": "https://www.ticketmaster.com/south-pole-illuminated-festival-2026-mcallen-mcallen-texas-12-19-2026/event/3A00656B09D5806D",
+        "date": "2026-12-19",
+        "time": "17:30:00",
+        "venueName": "McAllen Convention Center",
+        "venueAddress": "700 Convention Center Blvd.",
+        "venueCity": "McAllen",
+        "venueCountry": "United States Of America",
+        "segment": "Miscellaneous",
+        "genre": "Fairs & Festivals",
+        "subGenre": "Fairs & Festivals",
+        "image": "https://s1.ticketm.net/dam/a/139/88d0b962-4b62-49ad-b9cb-aed2e2f2f139_RETINA_LANDSCAPE_16_9.jpg",
+        "priceRange": null
       }
     ]
   },
   "meixedo": {
     "displayName": "Meixedo",
-    "lastUpdated": "2026-12-05T14:56:18.175Z",
+    "lastUpdated": "2026-12-06T14:55:05.614Z",
     "eventCount": 0,
     "events": []
   },
   "melbourne": {
     "displayName": "Melbourne",
-    "lastUpdated": "2026-12-05T14:56:19.940Z",
+    "lastUpdated": "2026-12-06T14:55:07.595Z",
     "eventCount": 0,
     "events": []
   },
   "memphis": {
     "displayName": "Memphis",
-    "lastUpdated": "2026-12-05T14:56:21.766Z",
+    "lastUpdated": "2026-12-06T14:55:09.449Z",
     "eventCount": 9,
     "events": [
       {
@@ -2460,7 +2459,7 @@
   },
   "mesa": {
     "displayName": "Mesa",
-    "lastUpdated": "2026-12-05T14:56:23.502Z",
+    "lastUpdated": "2026-12-06T14:55:11.343Z",
     "eventCount": 1,
     "events": [
       {
@@ -2483,79 +2482,63 @@
   },
   "miami": {
     "displayName": "Miami",
-    "lastUpdated": "2026-12-05T14:56:25.291Z",
+    "lastUpdated": "2026-12-06T14:55:13.253Z",
     "eventCount": 0,
     "events": []
   },
   "michigan": {
     "displayName": "Michigan",
-    "lastUpdated": "2026-12-05T14:56:27.098Z",
+    "lastUpdated": "2026-12-06T14:55:15.190Z",
     "eventCount": 0,
     "events": []
   },
   "milan": {
     "displayName": "Milan",
-    "lastUpdated": "2026-12-05T14:56:28.769Z",
+    "lastUpdated": "2026-12-06T14:55:16.896Z",
     "eventCount": 0,
     "events": []
   },
   "milwaukee": {
     "displayName": "Milwaukee",
-    "lastUpdated": "2026-12-05T14:56:30.564Z",
+    "lastUpdated": "2026-12-06T14:55:18.795Z",
     "eventCount": 0,
     "events": []
   },
   "minneapolis": {
     "displayName": "Minneapolis",
-    "lastUpdated": "2026-12-05T14:56:32.370Z",
+    "lastUpdated": "2026-12-06T14:55:20.850Z",
     "eventCount": 0,
     "events": []
   },
   "monaco": {
     "displayName": "Monaco",
-    "lastUpdated": "2026-12-05T14:56:33.965Z",
+    "lastUpdated": "2026-12-06T14:55:22.496Z",
     "eventCount": 0,
     "events": []
   },
   "montreal": {
     "displayName": "Montreal",
-    "lastUpdated": "2026-12-05T14:56:35.771Z",
+    "lastUpdated": "2026-12-06T14:55:24.474Z",
     "eventCount": 0,
     "events": []
   },
   "munich": {
     "displayName": "Munich",
-    "lastUpdated": "2026-12-05T14:56:37.528Z",
+    "lastUpdated": "2026-12-06T14:55:26.345Z",
     "eventCount": 0,
     "events": []
   },
   "naples": {
     "displayName": "Naples",
-    "lastUpdated": "2026-12-05T14:56:39.165Z",
+    "lastUpdated": "2026-12-06T14:55:28.042Z",
     "eventCount": 0,
     "events": []
   },
   "nashville": {
     "displayName": "Nashville",
-    "lastUpdated": "2026-12-05T14:56:40.969Z",
-    "eventCount": 2,
+    "lastUpdated": "2026-12-06T14:55:29.892Z",
+    "eventCount": 1,
     "events": [
-      {
-        "id": "G5viZ_KSRy6OQ",
-        "name": "Audi 2026 MLS Playoffs Eastern Conference Semifinal - IF NECESSARY",
-        "url": "https://www.ticketmaster.com/audi-2026-mls-playoffs-eastern-conference-nashville-tennessee-12-05-2026/event/1B00653CEFE4781A",
-        "date": "2026-12-05",
-        "time": null,
-        "venueName": "GEODIS Park",
-        "venueAddress": "501 S. Benton Ave",
-        "venueCity": "Nashville",
-        "venueCountry": "United States Of America",
-        "segment": "Sports",
-        "genre": "Soccer",
-        "subGenre": "MLS",
-        "image": "https://s1.ticketm.net/dam/a/dbd/2eb9f8eb-88d4-42e2-8b9a-2419a5c79dbd_RETINA_PORTRAIT_16_9.jpg",
-        "priceRange": null
-      },
       {
         "id": "G5viZ_KSYdENk",
         "name": "Audi 2026 MLS Playoffs Eastern Conference Final - IF NECESSARY",
@@ -2576,7 +2559,7 @@
   },
   "nevada": {
     "displayName": "Nevada",
-    "lastUpdated": "2026-12-05T14:56:42.879Z",
+    "lastUpdated": "2026-12-06T14:55:32.066Z",
     "eventCount": 10,
     "events": [
       {
@@ -2743,19 +2726,19 @@
   },
   "newjersey": {
     "displayName": "New Jersey",
-    "lastUpdated": "2026-12-05T14:56:44.805Z",
+    "lastUpdated": "2026-12-06T14:55:34.145Z",
     "eventCount": 0,
     "events": []
   },
   "neworleans": {
     "displayName": "New Orleans",
-    "lastUpdated": "2026-12-05T14:56:46.515Z",
+    "lastUpdated": "2026-12-06T14:55:35.919Z",
     "eventCount": 0,
     "events": []
   },
   "newyork": {
     "displayName": "New York",
-    "lastUpdated": "2026-12-05T14:56:48.332Z",
+    "lastUpdated": "2026-12-06T14:55:37.777Z",
     "eventCount": 1,
     "events": [
       {
@@ -2778,14 +2761,14 @@
   },
   "nice": {
     "displayName": "Nice",
-    "lastUpdated": "2026-12-05T14:56:49.935Z",
+    "lastUpdated": "2026-12-06T14:55:39.486Z",
     "eventCount": 0,
     "events": []
   },
   "northcarolina": {
     "displayName": "North Carolina",
-    "lastUpdated": "2026-12-05T14:56:51.919Z",
-    "eventCount": 6,
+    "lastUpdated": "2026-12-06T14:55:41.668Z",
+    "eventCount": 7,
     "events": [
       {
         "id": "G5eVZ_f9hLEON",
@@ -2793,6 +2776,22 @@
         "url": "https://www.ticketmaster.com/2026-mls-playoffs-conference-semifinal-charlotte-charlotte-north-carolina-12-06-2026/event/2D006545DB7E7823",
         "date": "2026-12-06",
         "time": "12:00:00",
+        "venueName": "Bank of America Stadium",
+        "venueAddress": "800 South Mint Street",
+        "venueCity": "Charlotte",
+        "venueCountry": "United States Of America",
+        "segment": "Sports",
+        "genre": "Soccer",
+        "subGenre": "MLS",
+        "image": "https://s1.ticketm.net/dam/a/f6e/308835c9-2787-46e7-b887-3fe19dcc6f6e_SOURCE",
+        "priceRange": null
+      },
+      {
+        "id": "G5eVZ_f9jgESt",
+        "name": "2026 MLS Playoffs Conference Finals: Charlotte FC v Columbus Crew",
+        "url": "https://www.ticketmaster.com/2026-mls-playoffs-conference-finals-charlotte-charlotte-north-carolina-12-12-2026/event/2D006545DCD67CE9",
+        "date": "2026-12-12",
+        "time": "12:30:00",
         "venueName": "Bank of America Stadium",
         "venueAddress": "800 South Mint Street",
         "venueCity": "Charlotte",
@@ -2887,31 +2886,31 @@
   },
   "nuremberg": {
     "displayName": "Nuremberg",
-    "lastUpdated": "2026-12-05T14:56:53.598Z",
+    "lastUpdated": "2026-12-06T14:55:43.432Z",
     "eventCount": 0,
     "events": []
   },
   "oklahomacity": {
     "displayName": "Oklahoma City",
-    "lastUpdated": "2026-12-05T14:56:55.361Z",
+    "lastUpdated": "2026-12-06T14:55:45.367Z",
     "eventCount": 0,
     "events": []
   },
   "omaha": {
     "displayName": "Omaha",
-    "lastUpdated": "2026-12-05T14:56:57.104Z",
+    "lastUpdated": "2026-12-06T14:55:47.240Z",
     "eventCount": 0,
     "events": []
   },
   "oman": {
     "displayName": "Oman",
-    "lastUpdated": "2026-12-05T14:56:58.633Z",
+    "lastUpdated": "2026-12-06T14:55:48.888Z",
     "eventCount": 0,
     "events": []
   },
   "oregon": {
     "displayName": "Oregon",
-    "lastUpdated": "2026-12-05T14:57:00.320Z",
+    "lastUpdated": "2026-12-06T14:55:50.757Z",
     "eventCount": 1,
     "events": [
       {
@@ -2934,7 +2933,7 @@
   },
   "orlando": {
     "displayName": "Orlando",
-    "lastUpdated": "2026-12-05T14:57:02.153Z",
+    "lastUpdated": "2026-12-06T14:55:52.869Z",
     "eventCount": 1,
     "events": [
       {
@@ -2957,67 +2956,67 @@
   },
   "oslo": {
     "displayName": "Oslo",
-    "lastUpdated": "2026-12-05T14:57:03.866Z",
+    "lastUpdated": "2026-12-06T14:55:54.674Z",
     "eventCount": 0,
     "events": []
   },
   "ottawa": {
     "displayName": "Ottawa",
-    "lastUpdated": "2026-12-05T14:57:05.718Z",
+    "lastUpdated": "2026-12-06T14:55:56.554Z",
     "eventCount": 0,
     "events": []
   },
   "pansol": {
     "displayName": "Pansol",
-    "lastUpdated": "2026-12-05T14:57:07.314Z",
+    "lastUpdated": "2026-12-06T14:55:58.254Z",
     "eventCount": 0,
     "events": []
   },
   "paris": {
     "displayName": "Paris",
-    "lastUpdated": "2026-12-05T14:57:08.982Z",
+    "lastUpdated": "2026-12-06T14:56:00.024Z",
     "eventCount": 0,
     "events": []
   },
   "perth": {
     "displayName": "Perth",
-    "lastUpdated": "2026-12-05T14:57:10.603Z",
+    "lastUpdated": "2026-12-06T14:56:01.830Z",
     "eventCount": 0,
     "events": []
   },
   "philadelphia": {
     "displayName": "Philadelphia",
-    "lastUpdated": "2026-12-05T14:57:12.416Z",
+    "lastUpdated": "2026-12-06T14:56:03.835Z",
     "eventCount": 0,
     "events": []
   },
   "phoenix": {
     "displayName": "Phoenix",
-    "lastUpdated": "2026-12-05T14:57:14.240Z",
+    "lastUpdated": "2026-12-06T14:56:05.725Z",
     "eventCount": 0,
     "events": []
   },
   "pittsburgh": {
     "displayName": "Pittsburgh",
-    "lastUpdated": "2026-12-05T14:57:15.988Z",
+    "lastUpdated": "2026-12-06T14:56:07.795Z",
     "eventCount": 0,
     "events": []
   },
   "porto": {
     "displayName": "Porto",
-    "lastUpdated": "2026-12-05T14:57:17.577Z",
+    "lastUpdated": "2026-12-06T14:56:09.505Z",
     "eventCount": 0,
     "events": []
   },
   "prague": {
     "displayName": "Prague",
-    "lastUpdated": "2026-12-05T14:57:19.209Z",
+    "lastUpdated": "2026-12-06T14:56:11.227Z",
     "eventCount": 0,
     "events": []
   },
   "providence": {
     "displayName": "Providence",
-    "lastUpdated": "2026-12-05T14:57:21.096Z",
+    "lastUpdated": "2026-12-06T14:56:13.222Z",
     "eventCount": 2,
     "events": [
       {
@@ -3056,49 +3055,66 @@
   },
   "puertovallarta": {
     "displayName": "Puerto Vallarta",
-    "lastUpdated": "2026-12-05T14:57:22.686Z",
+    "lastUpdated": "2026-12-06T14:56:14.942Z",
     "eventCount": 0,
     "events": []
   },
   "qatar": {
     "displayName": "Qatar",
-    "lastUpdated": "2026-12-05T14:57:24.381Z",
+    "lastUpdated": "2026-12-06T14:56:16.711Z",
     "eventCount": 0,
     "events": []
   },
   "quebeccity": {
     "displayName": "Quebec City",
-    "lastUpdated": "2026-12-05T14:57:26.016Z",
+    "lastUpdated": "2026-12-06T14:56:18.403Z",
     "eventCount": 0,
     "events": []
   },
   "queens": {
     "displayName": "Queens",
-    "lastUpdated": "2026-12-05T14:57:27.666Z",
+    "lastUpdated": "2026-12-06T14:56:20.154Z",
     "eventCount": 0,
     "events": []
   },
   "queenstown": {
     "displayName": "Queenstown",
-    "lastUpdated": "2026-12-05T14:57:29.081Z",
+    "lastUpdated": "2026-12-06T14:56:21.875Z",
     "eventCount": 0,
     "events": []
   },
   "raleigh": {
     "displayName": "Raleigh",
-    "lastUpdated": "2026-12-05T14:57:30.922Z",
+    "lastUpdated": "2026-12-06T14:56:23.858Z",
     "eventCount": 0,
     "events": []
   },
   "reno": {
     "displayName": "Reno",
-    "lastUpdated": "2026-12-05T14:57:32.655Z",
-    "eventCount": 0,
-    "events": []
+    "lastUpdated": "2026-12-06T14:56:25.699Z",
+    "eventCount": 1,
+    "events": [
+      {
+        "id": "1A9ZkpdGkel0H7R",
+        "name": "Seekers Summit",
+        "url": "https://www.ticketmaster.com/seekers-summit-reno-nevada-03-20-2027/event/17006583AB93C12F",
+        "date": "2027-03-20",
+        "time": "10:00:00",
+        "venueName": "Reno - Sparks Convention Center",
+        "venueAddress": "4599 S. Virginia Street",
+        "venueCity": "Reno",
+        "venueCountry": "United States Of America",
+        "segment": "Miscellaneous",
+        "genre": "Community/Civic",
+        "subGenre": "Community/Civic",
+        "image": "https://s1.ticketm.net/dam/c/c09/cbee274e-eb99-4431-bfb0-21dee7684c09_105321_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+        "priceRange": null
+      }
+    ]
   },
   "richmond": {
     "displayName": "Richmond",
-    "lastUpdated": "2026-12-05T14:57:34.356Z",
+    "lastUpdated": "2026-12-06T14:56:27.649Z",
     "eventCount": 9,
     "events": [
       {
@@ -3249,19 +3265,19 @@
   },
   "riverside": {
     "displayName": "Riverside",
-    "lastUpdated": "2026-12-05T14:57:35.976Z",
+    "lastUpdated": "2026-12-06T14:56:29.353Z",
     "eventCount": 0,
     "events": []
   },
   "riyadh": {
     "displayName": "Riyadh",
-    "lastUpdated": "2026-12-05T14:57:37.658Z",
+    "lastUpdated": "2026-12-06T14:56:31.141Z",
     "eventCount": 0,
     "events": []
   },
   "rochester": {
     "displayName": "Rochester",
-    "lastUpdated": "2026-12-05T14:57:39.610Z",
+    "lastUpdated": "2026-12-06T14:56:33.258Z",
     "eventCount": 10,
     "events": [
       {
@@ -3428,13 +3444,13 @@
   },
   "rome": {
     "displayName": "Rome",
-    "lastUpdated": "2026-12-05T14:57:41.204Z",
+    "lastUpdated": "2026-12-06T14:56:35.013Z",
     "eventCount": 0,
     "events": []
   },
   "rotterdam": {
     "displayName": "Rotterdam",
-    "lastUpdated": "2026-12-05T14:57:43.034Z",
+    "lastUpdated": "2026-12-06T14:56:36.981Z",
     "eventCount": 2,
     "events": [
       {
@@ -3473,7 +3489,7 @@
   },
   "sacramento": {
     "displayName": "Sacramento",
-    "lastUpdated": "2026-12-05T14:57:44.833Z",
+    "lastUpdated": "2026-12-06T14:56:38.962Z",
     "eventCount": 9,
     "events": [
       {
@@ -3624,7 +3640,7 @@
   },
   "saltlakecity": {
     "displayName": "Salt Lake City",
-    "lastUpdated": "2026-12-05T14:57:46.474Z",
+    "lastUpdated": "2026-12-06T14:56:40.682Z",
     "eventCount": 1,
     "events": [
       {
@@ -3647,13 +3663,13 @@
   },
   "sanantonio": {
     "displayName": "San Antonio",
-    "lastUpdated": "2026-12-05T14:57:48.398Z",
+    "lastUpdated": "2026-12-06T14:56:42.900Z",
     "eventCount": 0,
     "events": []
   },
   "sandiego": {
     "displayName": "San Diego",
-    "lastUpdated": "2026-12-05T14:57:50.169Z",
+    "lastUpdated": "2026-12-06T14:56:44.803Z",
     "eventCount": 1,
     "events": [
       {
@@ -3676,79 +3692,79 @@
   },
   "sanfrancisco": {
     "displayName": "San Francisco",
-    "lastUpdated": "2026-12-05T14:57:51.877Z",
+    "lastUpdated": "2026-12-06T14:56:46.651Z",
     "eventCount": 0,
     "events": []
   },
   "sanjose": {
     "displayName": "San Jose",
-    "lastUpdated": "2026-12-05T14:57:53.672Z",
+    "lastUpdated": "2026-12-06T14:56:48.648Z",
     "eventCount": 0,
     "events": []
   },
   "seattle": {
     "displayName": "Seattle",
-    "lastUpdated": "2026-12-05T14:57:55.516Z",
+    "lastUpdated": "2026-12-06T14:56:50.506Z",
     "eventCount": 0,
     "events": []
   },
   "seville": {
     "displayName": "Seville",
-    "lastUpdated": "2026-12-05T14:57:57.107Z",
+    "lastUpdated": "2026-12-06T14:56:52.285Z",
     "eventCount": 0,
     "events": []
   },
   "shanghai": {
     "displayName": "Shanghai",
-    "lastUpdated": "2026-12-05T14:57:58.743Z",
+    "lastUpdated": "2026-12-06T14:56:53.997Z",
     "eventCount": 0,
     "events": []
   },
   "sheffield": {
     "displayName": "Sheffield",
-    "lastUpdated": "2026-12-05T14:58:00.620Z",
+    "lastUpdated": "2026-12-06T14:56:56.160Z",
     "eventCount": 0,
     "events": []
   },
   "singapore": {
     "displayName": "Singapore",
-    "lastUpdated": "2026-12-05T14:58:02.320Z",
+    "lastUpdated": "2026-12-06T14:56:57.941Z",
     "eventCount": 0,
     "events": []
   },
   "sofia": {
     "displayName": "Sofia",
-    "lastUpdated": "2026-12-05T14:58:03.998Z",
+    "lastUpdated": "2026-12-06T14:56:59.683Z",
     "eventCount": 0,
     "events": []
   },
   "split": {
     "displayName": "Split",
-    "lastUpdated": "2026-12-05T14:58:05.626Z",
+    "lastUpdated": "2026-12-06T14:57:01.536Z",
     "eventCount": 0,
     "events": []
   },
   "stlouis": {
     "displayName": "St Louis",
-    "lastUpdated": "2026-12-05T14:58:07.250Z",
+    "lastUpdated": "2026-12-06T14:57:03.231Z",
     "eventCount": 0,
     "events": []
   },
   "stockholm": {
     "displayName": "Stockholm",
-    "lastUpdated": "2026-12-05T14:58:08.997Z",
+    "lastUpdated": "2026-12-06T14:57:05.112Z",
     "eventCount": 0,
     "events": []
   },
   "stuttgart": {
     "displayName": "Stuttgart",
-    "lastUpdated": "2026-12-05T14:58:10.644Z",
+    "lastUpdated": "2026-12-06T14:57:06.853Z",
     "eventCount": 0,
     "events": []
   },
   "sulzbach": {
     "displayName": "Sulzbach",
-    "lastUpdated": "2026-12-05T14:58:12.555Z",
+    "lastUpdated": "2026-12-06T14:57:08.905Z",
     "eventCount": 3,
     "events": [
       {
@@ -3803,81 +3819,33 @@
   },
   "sydney": {
     "displayName": "Sydney",
-    "lastUpdated": "2026-12-05T14:58:14.420Z",
+    "lastUpdated": "2026-12-06T14:57:10.860Z",
     "eventCount": 0,
     "events": []
   },
   "tallahassee": {
     "displayName": "Tallahassee",
-    "lastUpdated": "2026-12-05T14:58:16.101Z",
+    "lastUpdated": "2026-12-06T14:57:12.594Z",
     "eventCount": 0,
     "events": []
   },
   "tampa": {
     "displayName": "Tampa",
-    "lastUpdated": "2026-12-05T14:58:17.889Z",
+    "lastUpdated": "2026-12-06T14:57:14.489Z",
     "eventCount": 0,
     "events": []
   },
   "tbilisi": {
     "displayName": "Tbilisi",
-    "lastUpdated": "2026-12-05T14:58:19.503Z",
+    "lastUpdated": "2026-12-06T14:57:16.275Z",
     "eventCount": 0,
     "events": []
   },
   "texas": {
     "displayName": "Texas",
-    "lastUpdated": "2026-12-05T14:58:21.615Z",
+    "lastUpdated": "2026-12-06T14:57:18.444Z",
     "eventCount": 10,
     "events": [
-      {
-        "id": "LvZ18Q9v4PVAjL8Z0XN7z",
-        "name": "BRICK CONVENTION | LEGO Fan Expo | Austin, TX",
-        "url": "https://www.universe.com/events/brick-convention-lego-fan-expo-austin-tx-tickets-JLZ5T6?ref=ticketmaster",
-        "date": "2026-12-05",
-        "time": "10:00:00",
-        "venueName": "Palmer Events Center",
-        "venueAddress": "900 Barton Springs Road",
-        "venueCity": "Austin",
-        "venueCountry": "United States Of America",
-        "segment": "Miscellaneous",
-        "genre": "Hobby/Special Interest Expos",
-        "subGenre": "Hobby/Special Interest Expos",
-        "image": "https://s1.ticketm.net/dam/a/cb9/2a470012-0338-429b-ae98-a4af0e8fdcb9_SOURCE",
-        "priceRange": null
-      },
-      {
-        "id": "G5dIZ_35oJ6H-",
-        "name": "Card Expo",
-        "url": "https://www.ticketmaster.com/card-expo-hidalgo-texas-12-05-2026/event/3A006522D1987F21",
-        "date": "2026-12-05",
-        "time": "10:30:00",
-        "venueName": "Payne Arena",
-        "venueAddress": "2600 N. 10th Street (Hwy 336)",
-        "venueCity": "Hidalgo",
-        "venueCountry": "United States Of America",
-        "segment": "Miscellaneous",
-        "genre": "Hobby/Special Interest Expos",
-        "subGenre": "Hobby/Special Interest Expos",
-        "image": "https://s1.ticketm.net/dam/e/b38/7d32adae-48e2-4b99-8000-bfcf56bcdb38_RETINA_PORTRAIT_16_9.jpg",
-        "priceRange": null
-      },
-      {
-        "id": "G5dIZ_pCQNPbj",
-        "name": "South Pole Illuminated Festival 2026 - McAllen Convention Center",
-        "url": "https://www.ticketmaster.com/south-pole-illuminated-festival-2026-mcallen-mcallen-texas-12-05-2026/event/3A0065639A8E561C",
-        "date": "2026-12-05",
-        "time": "17:30:00",
-        "venueName": "McAllen Convention Center",
-        "venueAddress": "700 Convention Center Blvd.",
-        "venueCity": "McAllen",
-        "venueCountry": "United States Of America",
-        "segment": "Miscellaneous",
-        "genre": "Fairs & Festivals",
-        "subGenre": "Fairs & Festivals",
-        "image": "https://s1.ticketm.net/dam/a/139/88d0b962-4b62-49ad-b9cb-aed2e2f2f139_RETINA_LANDSCAPE_16_9.jpg",
-        "priceRange": null
-      },
       {
         "id": "G5dIZ_35oE6Hz",
         "name": "Card Expo",
@@ -3989,36 +3957,84 @@
         "subGenre": "Hobby/Special Interest Expos",
         "image": "https://s1.ticketm.net/dam/a/cb9/2a470012-0338-429b-ae98-a4af0e8fdcb9_SOURCE",
         "priceRange": null
+      },
+      {
+        "id": "G5dIZ_pR6wrVO",
+        "name": "South Pole Illuminated Festival 2026 - McAllen Convention Center",
+        "url": "https://www.ticketmaster.com/south-pole-illuminated-festival-2026-mcallen-mcallen-texas-12-12-2026/event/3A00656BC7C9ED20",
+        "date": "2026-12-12",
+        "time": "17:30:00",
+        "venueName": "McAllen Convention Center",
+        "venueAddress": "700 Convention Center Blvd.",
+        "venueCity": "McAllen",
+        "venueCountry": "United States Of America",
+        "segment": "Miscellaneous",
+        "genre": "Fairs & Festivals",
+        "subGenre": "Fairs & Festivals",
+        "image": "https://s1.ticketm.net/dam/a/139/88d0b962-4b62-49ad-b9cb-aed2e2f2f139_RETINA_LANDSCAPE_16_9.jpg",
+        "priceRange": null
+      },
+      {
+        "id": "G5dIZ_pR6SmVi",
+        "name": "South Pole Illuminated Festival 2026 - McAllen Convention Center",
+        "url": "https://www.ticketmaster.com/south-pole-illuminated-festival-2026-mcallen-mcallen-texas-12-13-2026/event/3A00656BC7CEED2C",
+        "date": "2026-12-13",
+        "time": "17:30:00",
+        "venueName": "McAllen Convention Center",
+        "venueAddress": "700 Convention Center Blvd.",
+        "venueCity": "McAllen",
+        "venueCountry": "United States Of America",
+        "segment": "Miscellaneous",
+        "genre": "Fairs & Festivals",
+        "subGenre": "Fairs & Festivals",
+        "image": "https://s1.ticketm.net/dam/a/139/88d0b962-4b62-49ad-b9cb-aed2e2f2f139_RETINA_LANDSCAPE_16_9.jpg",
+        "priceRange": null
+      },
+      {
+        "id": "G5dIZ_piaszZi",
+        "name": "South Pole Illuminated Festival 2026 - McAllen Convention Center",
+        "url": "https://www.ticketmaster.com/south-pole-illuminated-festival-2026-mcallen-mcallen-texas-12-16-2026/event/3A00656B09C7802C",
+        "date": "2026-12-16",
+        "time": "17:30:00",
+        "venueName": "McAllen Convention Center",
+        "venueAddress": "700 Convention Center Blvd.",
+        "venueCity": "McAllen",
+        "venueCountry": "United States Of America",
+        "segment": "Miscellaneous",
+        "genre": "Fairs & Festivals",
+        "subGenre": "Fairs & Festivals",
+        "image": "https://s1.ticketm.net/dam/a/139/88d0b962-4b62-49ad-b9cb-aed2e2f2f139_RETINA_LANDSCAPE_16_9.jpg",
+        "priceRange": null
       }
     ]
   },
   "tokyo": {
     "displayName": "Tokyo",
-    "lastUpdated": "2026-12-05T14:58:23.295Z",
+    "lastUpdated": "2026-12-06T14:57:20.143Z",
     "eventCount": 0,
     "events": []
   },
   "toronto": {
     "displayName": "Toronto",
-    "lastUpdated": "2026-12-05T14:58:25.092Z",
+    "lastUpdated": "2026-12-06T14:57:22.062Z",
     "eventCount": 0,
     "events": []
   },
   "toulouse": {
     "displayName": "Toulouse",
-    "lastUpdated": "2026-12-05T14:58:26.758Z",
+    "lastUpdated": "2026-12-06T14:57:23.736Z",
     "eventCount": 0,
     "events": []
   },
   "tucson": {
     "displayName": "Tucson",
-    "lastUpdated": "2026-12-05T14:58:28.392Z",
+    "lastUpdated": "2026-12-06T14:57:25.443Z",
     "eventCount": 0,
     "events": []
   },
   "tulsa": {
     "displayName": "Tulsa",
-    "lastUpdated": "2026-12-05T14:58:30.108Z",
+    "lastUpdated": "2026-12-06T14:57:27.403Z",
     "eventCount": 1,
     "events": [
       {
@@ -4041,49 +4057,49 @@
   },
   "valencia": {
     "displayName": "Valencia",
-    "lastUpdated": "2026-12-05T14:58:31.749Z",
+    "lastUpdated": "2026-12-06T14:57:29.071Z",
     "eventCount": 0,
     "events": []
   },
   "vancouver": {
     "displayName": "Vancouver",
-    "lastUpdated": "2026-12-05T14:58:33.552Z",
+    "lastUpdated": "2026-12-06T14:57:31.050Z",
     "eventCount": 0,
     "events": []
   },
   "venice": {
     "displayName": "Venice",
-    "lastUpdated": "2026-12-05T14:58:35.220Z",
+    "lastUpdated": "2026-12-06T14:57:32.821Z",
     "eventCount": 0,
     "events": []
   },
   "victoria": {
     "displayName": "Victoria",
-    "lastUpdated": "2026-12-05T14:58:36.870Z",
+    "lastUpdated": "2026-12-06T14:57:34.533Z",
     "eventCount": 0,
     "events": []
   },
   "vienna": {
     "displayName": "Vienna",
-    "lastUpdated": "2026-12-05T14:58:38.472Z",
+    "lastUpdated": "2026-12-06T14:57:36.208Z",
     "eventCount": 0,
     "events": []
   },
   "virginiabeach": {
     "displayName": "Virginia Beach",
-    "lastUpdated": "2026-12-05T14:58:40.358Z",
+    "lastUpdated": "2026-12-06T14:57:38.021Z",
     "eventCount": 0,
     "events": []
   },
   "warren": {
     "displayName": "Warren",
-    "lastUpdated": "2026-12-05T14:58:41.987Z",
+    "lastUpdated": "2026-12-06T14:57:39.723Z",
     "eventCount": 0,
     "events": []
   },
   "warsaw": {
     "displayName": "Warsaw",
-    "lastUpdated": "2026-12-05T14:58:43.652Z",
+    "lastUpdated": "2026-12-06T14:57:41.474Z",
     "eventCount": 1,
     "events": [
       {
@@ -4106,36 +4122,20 @@
   },
   "washington": {
     "displayName": "Washington",
-    "lastUpdated": "2026-12-05T14:58:45.402Z",
+    "lastUpdated": "2026-12-06T14:57:43.296Z",
     "eventCount": 0,
     "events": []
   },
   "westgate": {
     "displayName": "Westgate",
-    "lastUpdated": "2026-12-05T14:58:47.904Z",
+    "lastUpdated": "2026-12-06T14:57:45.842Z",
     "eventCount": 10,
     "events": [
       {
-        "id": "LvZ18Q9v4PVAjL8Z0XN7z",
-        "name": "BRICK CONVENTION | LEGO Fan Expo | Austin, TX",
-        "url": "https://www.universe.com/events/brick-convention-lego-fan-expo-austin-tx-tickets-JLZ5T6?ref=ticketmaster",
-        "date": "2026-12-05",
-        "time": "10:00:00",
-        "venueName": "Palmer Events Center",
-        "venueAddress": "900 Barton Springs Road",
-        "venueCity": "Austin",
-        "venueCountry": "United States Of America",
-        "segment": "Miscellaneous",
-        "genre": "Hobby/Special Interest Expos",
-        "subGenre": "Hobby/Special Interest Expos",
-        "image": "https://s1.ticketm.net/dam/a/cb9/2a470012-0338-429b-ae98-a4af0e8fdcb9_SOURCE",
-        "priceRange": null
-      },
-      {
-        "id": "G5dIZ_35oJ6H-",
+        "id": "G5dIZ_35oE6Hz",
         "name": "Card Expo",
-        "url": "https://www.ticketmaster.com/card-expo-hidalgo-texas-12-05-2026/event/3A006522D1987F21",
-        "date": "2026-12-05",
+        "url": "https://www.ticketmaster.com/card-expo-hidalgo-texas-12-06-2026/event/3A006522D19C7F38",
+        "date": "2026-12-06",
         "time": "10:30:00",
         "venueName": "Payne Arena",
         "venueAddress": "2600 N. 10th Street (Hwy 336)",
@@ -4144,55 +4144,7 @@
         "segment": "Miscellaneous",
         "genre": "Hobby/Special Interest Expos",
         "subGenre": "Hobby/Special Interest Expos",
-        "image": "https://s1.ticketm.net/dam/e/b38/7d32adae-48e2-4b99-8000-bfcf56bcdb38_RETINA_PORTRAIT_16_9.jpg",
-        "priceRange": null
-      },
-      {
-        "id": "G5viZ_KSRy6OQ",
-        "name": "Audi 2026 MLS Playoffs Eastern Conference Semifinal - IF NECESSARY",
-        "url": "https://www.ticketmaster.com/audi-2026-mls-playoffs-eastern-conference-nashville-tennessee-12-05-2026/event/1B00653CEFE4781A",
-        "date": "2026-12-05",
-        "time": null,
-        "venueName": "GEODIS Park",
-        "venueAddress": "501 S. Benton Ave",
-        "venueCity": "Nashville",
-        "venueCountry": "United States Of America",
-        "segment": "Sports",
-        "genre": "Soccer",
-        "subGenre": "MLS",
-        "image": "https://s1.ticketm.net/dam/a/dbd/2eb9f8eb-88d4-42e2-8b9a-2419a5c79dbd_RETINA_PORTRAIT_16_9.jpg",
-        "priceRange": null
-      },
-      {
-        "id": "G5vYZ_5925f5N",
-        "name": "JOHN SUMMIT - CTRL ESCAPE ARENA TOUR",
-        "url": "https://www.ticketmaster.com/john-summit-ctrl-escape-arena-tour-oakland-california-12-05-2026/event/1C0064B5CF2D42E3",
-        "date": "2026-12-05",
-        "time": "19:00:00",
-        "venueName": "Oakland Arena",
-        "venueAddress": "7000 Coliseum Way",
-        "venueCity": "Oakland",
-        "venueCountry": "United States Of America",
-        "segment": "Music",
-        "genre": "Dance/Electronic",
-        "subGenre": "Amapiano",
-        "image": "https://s1.ticketm.net/dam/a/b99/44736a1a-46cb-41c3-8c65-d735b5a45b99_SOURCE",
-        "priceRange": null
-      },
-      {
-        "id": "G5dIZ_pCQNPbj",
-        "name": "South Pole Illuminated Festival 2026 - McAllen Convention Center",
-        "url": "https://www.ticketmaster.com/south-pole-illuminated-festival-2026-mcallen-mcallen-texas-12-05-2026/event/3A0065639A8E561C",
-        "date": "2026-12-05",
-        "time": "17:30:00",
-        "venueName": "McAllen Convention Center",
-        "venueAddress": "700 Convention Center Blvd.",
-        "venueCity": "McAllen",
-        "venueCountry": "United States Of America",
-        "segment": "Miscellaneous",
-        "genre": "Fairs & Festivals",
-        "subGenre": "Fairs & Festivals",
-        "image": "https://s1.ticketm.net/dam/a/139/88d0b962-4b62-49ad-b9cb-aed2e2f2f139_RETINA_LANDSCAPE_16_9.jpg",
+        "image": "https://s1.ticketm.net/dam/e/346/da70ae03-5944-4ea0-87af-4c51a6c07346_RETINA_PORTRAIT_16_9.jpg",
         "priceRange": null
       },
       {
@@ -4228,22 +4180,6 @@
         "priceRange": null
       },
       {
-        "id": "G5dIZ_35oE6Hz",
-        "name": "Card Expo",
-        "url": "https://www.ticketmaster.com/card-expo-hidalgo-texas-12-06-2026/event/3A006522D19C7F38",
-        "date": "2026-12-06",
-        "time": "10:30:00",
-        "venueName": "Payne Arena",
-        "venueAddress": "2600 N. 10th Street (Hwy 336)",
-        "venueCity": "Hidalgo",
-        "venueCountry": "United States Of America",
-        "segment": "Miscellaneous",
-        "genre": "Hobby/Special Interest Expos",
-        "subGenre": "Hobby/Special Interest Expos",
-        "image": "https://s1.ticketm.net/dam/e/346/da70ae03-5944-4ea0-87af-4c51a6c07346_RETINA_PORTRAIT_16_9.jpg",
-        "priceRange": null
-      },
-      {
         "id": "G5dIZ_pCQ0gbx",
         "name": "South Pole Illuminated Festival 2026 - McAllen Convention Center",
         "url": "https://www.ticketmaster.com/south-pole-illuminated-festival-2026-mcallen-mcallen-texas-12-06-2026/event/3A0065639A935622",
@@ -4274,30 +4210,110 @@
         "subGenre": "Fairs & Festivals",
         "image": "https://s1.ticketm.net/dam/a/139/88d0b962-4b62-49ad-b9cb-aed2e2f2f139_RETINA_LANDSCAPE_16_9.jpg",
         "priceRange": null
+      },
+      {
+        "id": "G5dIZ_pR6YCVp",
+        "name": "South Pole Illuminated Festival 2026 - McAllen Convention Center",
+        "url": "https://www.ticketmaster.com/south-pole-illuminated-festival-2026-mcallen-mcallen-texas-12-10-2026/event/3A00656BC7C0ED16",
+        "date": "2026-12-10",
+        "time": "17:30:00",
+        "venueName": "McAllen Convention Center",
+        "venueAddress": "700 Convention Center Blvd.",
+        "venueCity": "McAllen",
+        "venueCountry": "United States Of America",
+        "segment": "Miscellaneous",
+        "genre": "Fairs & Festivals",
+        "subGenre": "Fairs & Festivals",
+        "image": "https://s1.ticketm.net/dam/a/139/88d0b962-4b62-49ad-b9cb-aed2e2f2f139_RETINA_LANDSCAPE_16_9.jpg",
+        "priceRange": null
+      },
+      {
+        "id": "G5vzZ_fNuFhxI",
+        "name": "Conference Finals: Colorado Rapids vs. TBD",
+        "url": "https://www.ticketmaster.com/conference-finals-colorado-rapids-vs-tbd-commerce-city-colorado-12-11-2026/event/1E006548CD21B8A8",
+        "date": "2026-12-11",
+        "time": "19:30:00",
+        "venueName": "DICK'S Sporting Goods Park",
+        "venueAddress": "6000 Victory Way",
+        "venueCity": "Commerce City",
+        "venueCountry": "United States Of America",
+        "segment": "Sports",
+        "genre": "Soccer",
+        "subGenre": "MLS",
+        "image": "https://s1.ticketm.net/dam/a/225/2cffd701-e380-492a-8eb8-9ac35b931225_SOURCE",
+        "priceRange": null
+      },
+      {
+        "id": "G5viZ_KSYdENk",
+        "name": "Audi 2026 MLS Playoffs Eastern Conference Final - IF NECESSARY",
+        "url": "https://www.ticketmaster.com/audi-2026-mls-playoffs-eastern-conference-nashville-tennessee-12-11-2026/event/1B00653CF00E78C6",
+        "date": "2026-12-11",
+        "time": null,
+        "venueName": "GEODIS Park",
+        "venueAddress": "501 S. Benton Ave",
+        "venueCity": "Nashville",
+        "venueCountry": "United States Of America",
+        "segment": "Sports",
+        "genre": "Soccer",
+        "subGenre": "MLS",
+        "image": "https://s1.ticketm.net/dam/a/dbd/2eb9f8eb-88d4-42e2-8b9a-2419a5c79dbd_RETINA_PORTRAIT_16_9.jpg",
+        "priceRange": null
+      },
+      {
+        "id": "k7vGF_pU_iaaH",
+        "name": "Bimbo Summit, The Remnants",
+        "url": "https://www.ticketmaster.com/bimbo-summit-the-remnants-new-york-new-york-12-11-2026/event/0000656D99B0927C",
+        "date": "2026-12-11",
+        "time": "21:00:00",
+        "venueName": "Mercury Lounge",
+        "venueAddress": "217 East Houston St.",
+        "venueCity": "New York",
+        "venueCountry": "United States Of America",
+        "segment": "Music",
+        "genre": "Pop",
+        "subGenre": "Electro Pop",
+        "image": "https://s1.ticketm.net/dam/a/5b6/9a60c679-c793-4afa-a2f2-f871416905b6_SOURCE",
+        "priceRange": null
+      },
+      {
+        "id": "vvG1IZ_oAM_0ZM",
+        "name": "JOHN SUMMIT - CTRL ESCAPE TOUR",
+        "url": "https://www.ticketmaster.com/john-summit-ctrl-escape-tour-los-angeles-california-12-11-2026/event/0A00651177664037",
+        "date": "2026-12-11",
+        "time": "20:00:00",
+        "venueName": "Los Angeles Memorial Coliseum",
+        "venueAddress": "3911 S. Figueroa St",
+        "venueCity": "Los Angeles",
+        "venueCountry": "United States Of America",
+        "segment": "Music",
+        "genre": "Dance/Electronic",
+        "subGenre": "Amapiano",
+        "image": "https://s1.ticketm.net/dam/a/b99/44736a1a-46cb-41c3-8c65-d735b5a45b99_SOURCE",
+        "priceRange": null
       }
     ]
   },
   "winnipeg": {
     "displayName": "Winnipeg",
-    "lastUpdated": "2026-12-05T14:58:49.679Z",
+    "lastUpdated": "2026-12-06T14:57:47.598Z",
     "eventCount": 0,
     "events": []
   },
   "yerevan": {
     "displayName": "Yerevan",
-    "lastUpdated": "2026-12-05T14:58:51.279Z",
+    "lastUpdated": "2026-12-06T14:57:49.282Z",
     "eventCount": 0,
     "events": []
   },
   "zagreb": {
     "displayName": "Zagreb",
-    "lastUpdated": "2026-12-05T14:58:52.921Z",
+    "lastUpdated": "2026-12-06T14:57:51.058Z",
     "eventCount": 0,
     "events": []
   },
   "zurich": {
     "displayName": "Zurich",
-    "lastUpdated": "2026-12-05T14:58:54.644Z",
+    "lastUpdated": "2026-12-06T14:57:52.815Z",
     "eventCount": 1,
     "events": [
       {
